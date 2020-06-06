@@ -1,4 +1,16 @@
-Welcome to the **ghettoVCB-live** wiki!
+### Welcome to the **ghettoVCB-live** wiki!
 
 This is a heavily modified version of the original **ghettoVCB** and **ghettoVCB-restore**.
 
+#### ghettoVCB.sh -- backup VMs
+New features:
+* Backup with snapshots preserved
+* "Live" backup - restore VM to running state
+* File level compression of backup (the esx(i) gzip compression extremely slow)
+* Global settings overrides with settings in .vmx file (Settings->VM Options->Advanced, Edit configuration)
+
+configuration
+
+#### ghettoVCB-restore.sh -- restore VMs
+New features:
+* "Interactive" restore mode - an aided restore process is far better
