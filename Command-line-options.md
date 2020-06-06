@@ -1,0 +1,9 @@
+    -a     Backup all VMs on host
+    -f     List of VMs to backup (file)
+    -m     Name of VMs to backup (overrides -f and options in .vmx)
+    -c     VM configuration directory for VM backups
+    -g     Path to global ghettoVCB [configuration](configuration) file
+    -l     File to output logging
+    -w     ghettoVCB work directory (default: /tmp/ghettoVCB.work)
+    -x     ignore options in .vmx files
+    -d     Debug level [info|debug|dryrun] (default: info)
