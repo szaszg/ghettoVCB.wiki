@@ -74,15 +74,17 @@ The configuration file is a shell script, so you have to follow some rule:
     VM_SNAPSHOT_QUIESCE=0
     # Quiesce VM when taking snapshot (requires VMware Tools to be installed)
     
-    # default 15min timeout
     SNAPSHOT_TIMEOUT=15
+    # default 15min timeout
     
-    # Allow VMs with snapshots to be backed up, 1 - this WILL CONSOLIDATE EXISTING SNAPSHOTS!
-    # 2 - PRESERVE SNAPSOTS
     ALLOW_VMS_WITH_SNAPSHOTS_TO_BE_BACKEDUP=0
+    # Allow VMs with snapshots to be backed up
+    # 0 - no, ignore VMs with snapshots
+    # 1 - this WILL CONSOLIDATE EXISTING SNAPSHOTS!
+    # 2 - PRESERVE SNAPSOTS
     
-    # Create a second snapshot to restore VM in running state
     LIVE_VM_BACKUP=0
+    # Create a second snapshot to restore VM in running state
     
     ##########################################################
     # NON-PERSISTENT NFS-BACKUP OPTIONS
