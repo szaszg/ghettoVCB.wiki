@@ -9,7 +9,7 @@ New features:
 * File level compression of backup (the esx(i) gzip compression extremely slow)
 * Global settings overrides with settings in .vmx file (Settings->VM Options->Advanced, Edit configuration)
 
-configuration
+[Configuration file](https://github.com/szaszg/ghettoVCB/wiki/ghettoVCB.sh-configuration-file)
 
 #### ghettoVCB-restore.sh -- restore VMs
 New features:
