@@ -153,14 +153,23 @@ The configuration file is a shell script, so you have to follow some rule:
     EMAIL_USER_PASSWORD=
     # Email SMTP password
     
-    EMAIL_USER_PASSWORD=
+    EMAIL_FROM=
     # Email FROM
     
+    EMAIL_STARTTLS
+    # 0 - plain SMTP
+    # 1 - use STARTTLS for mail sending
+    
+    EMAIL_AUTH
+    # if empty - no authentication
+    # plain - AUTH PLAIN
+    # login - AUTH LOGIN
+    
     EMAIL_TO=auroa@primp-industries.com
-    # Comma seperated list of receiving email addresses
+    # Comma separated list of receiving email addresses
     
     EMAIL_ERRORS_TO=
-    # Comma seperated list of additional receiving email addresses if status is not "OK"
+    # Comma separated list of additional receiving email addresses if status is not "OK"
     
     ##########################################################
     # SLOW NAS CONFIGURATIONS - By Rapitharian
