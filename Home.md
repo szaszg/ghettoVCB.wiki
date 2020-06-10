@@ -7,7 +7,9 @@ New features:
 * Backup with snapshots preserved
 * "Live" backup - restore VM to running state
 * File level compression of backup (the esx(i) gzip compression extremely slow)
-* Global settings overrides with settings in .vmx file (Settings->VM Options->Advanced, Edit configuration)
+* support e-mail servers with starttls
+* customizable e-mail subject
+* Overrides global settings with settings in .vmx file (Settings->VM Options->Advanced, Edit configuration)
 
 [Configuration file](https://github.com/szaszg/ghettoVCB/wiki/ghettoVCB.sh-configuration-file)
 
