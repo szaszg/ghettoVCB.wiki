@@ -154,7 +154,8 @@ The configuration file is a shell script, so you have to follow some rule:
     # Email SMTP password
     
     EMAIL_FROM=
-    # Email FROM
+    # e-mail address of the sender
+    # you can use tokens: %%0, %%h, %%s and %%D similar to EMAIL_SUBJ
     
     EMAIL_STARTTLS
     # 0 - plain SMTP
@@ -170,6 +171,16 @@ The configuration file is a shell script, so you have to follow some rule:
     
     EMAIL_ERRORS_TO=
     # Comma separated list of additional receiving email addresses if status is not "OK"
+
+    EMAIL_SUBJ='%%0 - %%h %%s'
+    # template for e-mail subject
+    # %%0 - replaced with base name of the script (ghettoVCB.sh)
+    # %%h - replaced with hostname
+    # %%s - replaced with short status (status text without "decoration")
+    # %%S - replaced with long status text
+    
+    EMAIL_SUBJ_ERROR='%%0 - %%h %%s'
+    # template for e-mail subject if status is not "OK"status is not "OK"
     
     ##########################################################
     # SLOW NAS CONFIGURATIONS - By Rapitharian
